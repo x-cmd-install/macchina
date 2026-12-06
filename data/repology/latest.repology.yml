@@ -93,50 +93,6 @@
   origversion: null
   status: newest
   summary: System information fetcher, with an emphasis on performance and minimalism
-- repo: pkgsrc_current
-  srcname: sysutils/macchina
-  binname: macchina
-  visiblename: sysutils/macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: System information frontend with emphasis on performance
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - sysutils
-- repo: scoop
-  subrepo: main
-  binname: macchina
-  visiblename: macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: t2
-  srcname: macchina
-  visiblename: macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: A system information fetcher with an emphasis on performance
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - MIT
-  categories:
-    - extra/tool
-- repo: termux
-  srcname: macchina
-  binname: macchina
-  visiblename: macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: A system information fetcher, with an emphasis on performance and minimalism.
-  maintainers:
-    - termux@github
 - repo: liguros_stable
   srcname: app-misc/macchina
   visiblename: app-misc/macchina
@@ -267,6 +223,18 @@
     - mrjarviscraft+nix@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: Fast, minimal and customizable system information fetcher
+  maintainers:
+    - owen@owen.cafe
+    - mrjarviscraft+nix@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: macchina
   visiblename: macchina
@@ -327,6 +295,50 @@
     - pin@netbsd.org
   categories:
     - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/macchina
+  binname: macchina
+  visiblename: sysutils/macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: System information frontend with emphasis on performance
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - sysutils
+- repo: scoop
+  subrepo: main
+  binname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: t2
+  srcname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: A system information fetcher with an emphasis on performance
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - MIT
+  categories:
+    - extra/tool
+- repo: termux
+  srcname: macchina
+  binname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: A system information fetcher, with an emphasis on performance and minimalism.
+  maintainers:
+    - termux@github
 - repo: vylen
   subrepo: community
   srcname: macchina
