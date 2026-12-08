@@ -32,27 +32,27 @@ Total: **2,867** lines of code across **30** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.4.0` (2024-11-03)
-- **Last commit**: 2025-03-08
+- **Last commit**: 2026-12-08
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 2,000 · **Forks**: 75 · **Open issues**: 152 · **Contributors**: 23
+- **Stars**: 2,000 · **Forks**: 75 · **Open issues**: 152 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 137 · **Open PRs**: 8 · **Closed issues**: 148 · **Open issues**: 4 · **Commits**: 877
+- **Releases**: 68 · **Merged PRs**: 138 · **Open PRs**: 7 · **Closed issues**: 148 · **Open issues**: 4 · **Commits**: 879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2025-12-12 | 0 | 0 | 3 | 5 | 1 | 0 |
-| last720d | 2024-12-17 | 0 | 0 | 5 | 12 | 2 | 2 |
+| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2025-12-13 | 0 | 1 | 2 | 5 | 1 | 1 |
+| last720d | 2024-12-18 | 0 | 1 | 4 | 12 | 2 | 4 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for macchina lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T07:10:54Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:25:13Z._
