@@ -1,11 +1,3 @@
-- repo: gnuguix
-  srcname: macchina
-  binname: macchina
-  visiblename: macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: System information fetcher with an emphasis on performance
 - repo: alpine_edge
   subrepo: testing
   srcname: macchina
@@ -86,6 +78,14 @@
     - Unicode-DFS-2016
   categories:
     - app-misc
+- repo: gnuguix
+  srcname: macchina
+  binname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: System information fetcher with an emphasis on performance
 - repo: homebrew
   srcname: macchina
   visiblename: macchina
@@ -93,39 +93,6 @@
   origversion: null
   status: newest
   summary: System information fetcher, with an emphasis on performance and minimalism
-- repo: pkgsrc_2026_3
-  srcname: sysutils/macchina
-  binname: macchina
-  visiblename: sysutils/macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: System information frontend with emphasis on performance
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - sysutils
-- repo: pkgsrc_current
-  srcname: sysutils/macchina
-  binname: macchina
-  visiblename: sysutils/macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  summary: System information frontend with emphasis on performance
-  maintainers:
-    - pin@netbsd.org
-  categories:
-    - sysutils
-- repo: scoop
-  subrepo: main
-  binname: macchina
-  visiblename: macchina
-  version: 6.4.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: app-misc/macchina
   visiblename: app-misc/macchina
@@ -316,6 +283,39 @@
     - pin@netbsd.org
   categories:
     - sysutils
+- repo: pkgsrc_2026_3
+  srcname: sysutils/macchina
+  binname: macchina
+  visiblename: sysutils/macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: System information frontend with emphasis on performance
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/macchina
+  binname: macchina
+  visiblename: sysutils/macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  summary: System information frontend with emphasis on performance
+  maintainers:
+    - pin@netbsd.org
+  categories:
+    - sysutils
+- repo: scoop
+  subrepo: main
+  binname: macchina
+  visiblename: macchina
+  version: 6.4.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: t2
   srcname: macchina
   visiblename: macchina
@@ -346,6 +346,6 @@
   version: 6.4.0
   origversion: 6.4.0-1
   status: newest
-  summary: Fast, minimal and customizable system information frontend.
+  summary: A system information fetcher, with an (unhealthy) emphasis on performance.
   maintainers:
     - wonkru-dev@proton.me
