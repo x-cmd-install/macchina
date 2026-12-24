@@ -37,7 +37,7 @@ Total: **2,867** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,999 · **Forks**: 75 · **Open issues**: 154 · **Contributors**: 24
+- **Stars**: 2,000 · **Forks**: 75 · **Open issues**: 154 · **Contributors**: 24
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,867** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 1 | 1 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 2 | 1 | 1 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 2 | 1 | 1 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 2 | 1 | 2 | 0 |
-| 360d | 2025-12-28 | 0 | 1 | 2 | 5 | 2 | 1 |
-| last720d | 2025-01-02 | 0 | 1 | 4 | 12 | 3 | 4 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 1 | 1 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 2 | 1 | 1 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 2 | 1 | 1 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 2 | 1 | 2 | 0 |
+| 360d | 2025-12-29 | 0 | 1 | 2 | 5 | 2 | 1 |
+| last720d | 2025-01-03 | 0 | 1 | 4 | 12 | 3 | 4 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for macchina lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:25:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:29:29Z._
